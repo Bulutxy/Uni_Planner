@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Baslik -->
+
+    <!-- Ders Programi Listesi -->
+
+    <!-- Alt Baslik -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:text="Haftalik Ders Programi"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <ListView
+        android:id="@+id/listProgram"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="50dp"
+        android:layout_weight="1"
+        android:dividerHeight="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Yeni Ders Ekle"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        tools:ignore="HardcodedText"/>
+
+    <!-- Ders Adi -->
+    <EditText
+        android:id="@+id/txtDersAdi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ders adi"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Ders Sayisi -->
+    <EditText
+        android:id="@+id/txtDersSuresi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kac ders? (1 ders = 50 dk)"
+        android:inputType="number"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Baslangic Saati -->
+    <EditText
+        android:id="@+id/txtBaslangic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Baslangic saati (09:00)"
+        android:inputType="time"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Gun Secimi -->
+    <Spinner
+        android:id="@+id/spinnerGun"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Ekle Butonu -->
+    <Button
+        android:id="@+id/btnDersEkle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dersi Ekle"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

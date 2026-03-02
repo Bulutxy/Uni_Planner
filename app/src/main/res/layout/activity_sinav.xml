@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F4F6F9">
+
+    <!-- BAŞLIK -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:gravity="start"
+        android:paddingBottom="12dp"
+        android:text="Sınav Takvimi"
+        android:textColor="#2c3e50"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+
+    <!-- DERS ADI -->
+    <EditText
+        android:id="@+id/edtDers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ders Adı"
+        android:inputType="textPersonName"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- TARİH -->
+    <EditText
+        android:id="@+id/edtTarih"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Tarih (15.01.2026)"
+        android:inputType="date"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- SAAT -->
+    <EditText
+        android:id="@+id/edtSaat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Saat (13:30)"
+        android:inputType="time"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- KAYDET BUTONU -->
+    <Button
+        android:id="@+id/btnEkle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#44bd32"
+        android:text="Sınavı Ekle"
+        android:textColor="#ffffff"
+        tools:ignore="TextContrastCheck" />
+
+    <!-- LİSTE BAŞLIĞI -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Yaklaşan Sınavlar"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingTop="16dp"
+        android:textColor="#2f3640"/>
+
+    <!-- SINAV LİSTESİ -->
+    <ListView
+        android:id="@+id/listSinavlar"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_weight="1"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>

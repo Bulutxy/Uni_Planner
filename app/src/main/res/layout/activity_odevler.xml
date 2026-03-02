@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F4F6F9">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ödevler"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#2c3e50"
+        android:gravity="start"
+        android:paddingBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtOdevAdi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ödev Adı"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <EditText
+        android:id="@+id/edtOdevDers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ders"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <EditText
+        android:id="@+id/edtOdevTarih"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Teslim Tarihi (dd.MM.yyyy)"
+        android:inputType="date"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <Button
+        android:id="@+id/btnOdevEkle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="#0984e3"
+        android:text="Ödev Ekle"
+        android:textColor="#ffffff"
+        tools:ignore="TextContrastCheck" />
+
+    <ListView
+        android:id="@+id/listOdevler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F8">
+
+    <!-- ANA KAYIT EKRANI -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- BAŞLIK -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UniPlanner - Kayıt Ol"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#2C3E50"
+                android:layout_gravity="center"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- AD SOYAD -->
+            <EditText
+                android:id="@+id/edtAd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ad Soyad"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <!-- EMAIL -->
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="E-posta"
+                android:inputType="textEmailAddress"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <!-- ŞİFRE -->
+            <EditText
+                android:id="@+id/edtSifre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Şifre"
+                android:inputType="textPassword"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <!-- ŞİFRE TEKRAR -->
+            <EditText
+                android:id="@+id/edtSifreTekrar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Şifre Tekrar"
+                android:inputType="textPassword"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <!-- KABUL CHECKBOX -->
+            <CheckBox
+                android:id="@+id/chkKabul"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kullanım koşullarını ve gizlilik politikasını kabul ediyorum"
+                android:layout_marginTop="16dp"/>
+
+            <!-- KAYIT BUTONU -->
+            <Button
+                android:id="@+id/btnKayit"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="#44bd32"
+                android:text="Hesap Oluştur"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                tools:ignore="TextContrastCheck" />
+
+            <!-- GİRİŞE DÖN -->
+            <TextView
+                android:id="@+id/txtGiris"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Zaten hesabın var mı? Giriş yap"
+                android:textColor="#2980b9"
+                android:layout_marginTop="20dp"
+                android:layout_gravity="center"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- KOŞULLAR ALT PANELİ -->
+    <FrameLayout
+        android:id="@+id/panelKosullar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="#FFFFFF"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kullanım Koşulları"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:paddingBottom="10dp"/>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="200dp">
+
+                <TextView
+                    android:id="@+id/txtKosullar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="UniPlanner uygulaması demo amaçlıdır. Kullanıcı bilgileri sadece cihaz içinde saklanır. Uygulama herhangi bir hukuki sorumluluk kabul etmez."
+                    android:textColor="#2C3E50"/>
+            </ScrollView>
+
+            <Button
+                android:id="@+id/btnKosulKabul"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Kabul Ediyorum"
+                android:background="#44bd32"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

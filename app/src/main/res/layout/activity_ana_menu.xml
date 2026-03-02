@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6F8"
+    android:padding="16dp">
+
+    <!-- BAŞLIK -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Üniversite Planlama"
+        android:textColor="#2C3E50"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp"/>
+
+    <!-- MENÜ KARTLARI -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="2"
+        android:useDefaultMargins="true">
+
+        <!-- Dersler -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardDersler"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="📚 Dersler"
+                android:textSize="20sp" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Program -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardProgram"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="🗓 Program"
+                android:textSize="20sp" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Sınavlar -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardSinav"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="📝 Sınavlar"
+                android:textSize="20sp" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Ödevler -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardOdev"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="📂 Ödevler"
+                android:textSize="20sp" />
+        </androidx.cardview.widget.CardView>
+
+    </GridLayout>
+
+    <!-- ÇIKIŞ YAP BUTONU -->
+    <Button
+        android:id="@+id/btnCikis"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:background="#e74c3c"
+        android:text="Çıkış Yap"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        tools:ignore="TextContrastCheck" />
+
+</LinearLayout>
